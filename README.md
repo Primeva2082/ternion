@@ -14,12 +14,12 @@ Conceived at the turn of the century, the FS-3 Ternion is a large, twin-engine m
 | Empty weight | 19,100 kg |
 | Max takeoff weight | 39,800 kg |
 | Internal fuel | 12,000 kg |
-| Engines | 2 × turbofan, 115 kN dry / 175 kN with afterburner (each) |
+| Engines | 2 × turbofan, 115 kN dry / 175 kN with afterburner (per engine) |
 | Top speed | ~2,140 km/h (Mach 2.05) at 11,000 m, ~1,570 km/h at sea level |
 | Cruise speed | ~940 km/h at 11,000 m |
-| Range | ~5,600 km (clean, internal fuel) |
+| Range | ~5,600 km (internal fuel) |
 | Stall speed | 190 km/h |
-| Armament | 20mm rotary cannon, 1,200 rounds |
+| Armament (inbuilt) | 20mm rotary cannon, 1,200 rounds |
 
 ## Hardpoints
 
