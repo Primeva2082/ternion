@@ -1,6 +1,6 @@
 # FS-3 Ternion
 
-Conceived at the turn of the century, the FS-3 Ternion is a large, twin-engine multirole fighter. Initially developed for long-endurance patrols over the Pacific, it was later adapted to meet expanding operational demands. Despite lacking stealth characteristics, frequent upgrade packages have allowed the Ternion to continue serving as a reliable defender of the Heartland.
+Conceived at the turn of the century, the FS-3 Ternion is a large, twin-engine multirole fighter. Initially developed for long-endurance patrols over the Pacific, it was later adapted to meet expanding operational demands. Despite lacking stealth characteristics, frequent upgrade packages have allowed the Ternion to continue serving as a reliable defender of the Heartland.</br>
 <sub>The FS-3 is a mod for Nuclear Option.<sub>
 
 ## Specifications
